@@ -7,7 +7,7 @@
     <td width="42%" valign="top">
       <h3>Tech Stack</h3>
       <p><strong>Languages</strong></p>
-      <img src="https://skillicons.dev/icons?i=html,css,cpp,js&theme=dark&size=28" alt="C++, JavaScript, HTML, CSS" /><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,cpp,java,js&theme=dark&size=28" alt="C++, JavaScript, HTML, CSS" /><br/>
       <p><strong>Frontend & Backend</strong></p>
       <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express&theme=dark&size=28" alt="React, Vite, Tailwind CSS, Node.js, Express" />
       <img src="https://skillicons.dev/icons?i=spring,hibernate&theme=dark&size=28" alt="Spring and Hibernate" />
